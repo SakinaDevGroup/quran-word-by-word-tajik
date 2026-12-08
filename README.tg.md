@@ -81,7 +81,7 @@ SQLite: `words(id, location UNIQUE, surah, ayah, position, char_type, arabic, tr
 | Версия | Тағйирот |
 |---|---|
 | v1.1 | Номҳои Аллоҳ ва номҳои хос бо ҳарфи калон ([corrections/capital-letters.tsv](corrections/capital-letters.tsv)) |
-| v1.0 | Нашри аввал |
+| v1.0 | Нашри аввал (бо v1.1 иваз ва нест карда шуд) |
 
 ## Истифода
 

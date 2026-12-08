@@ -83,7 +83,7 @@ The meanings follow the Persian word-by-word translation and stay close to the A
 | Version | Changes |
 |---|---|
 | v1.1 | Names of Allah and proper names with capital letters ([corrections/capital-letters.tsv](corrections/capital-letters.tsv)) |
-| v1.0 | First release |
+| v1.0 | First release (replaced by v1.1 and removed) |
 
 ## Use
 

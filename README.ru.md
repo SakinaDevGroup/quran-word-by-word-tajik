@@ -81,7 +81,7 @@ SQLite: `words(id, location UNIQUE, surah, ayah, position, char_type, arabic, tr
 | Версия | Изменения |
 |---|---|
 | v1.1 | Имена Аллаха и имена собственные с заглавной буквы ([corrections/capital-letters.tsv](corrections/capital-letters.tsv)) |
-| v1.0 | Первый выпуск |
+| v1.0 | Первый выпуск (заменён v1.1 и удалён) |
 
 ## Использование
 
