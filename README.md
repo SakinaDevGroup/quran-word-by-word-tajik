@@ -10,7 +10,7 @@
 |---|---|
 | **GitHub** | https://github.com/SakinaDevGroup/quran-word-by-word-tajik |
 | **Hugging Face** | https://huggingface.co/datasets/SakinaDevGroup/quran-word-by-word-tajik |
-| **Download (zip: JSON + SQLite)** | [quran.word.by.word.tajik.zip](https://github.com/SakinaDevGroup/quran-word-by-word-tajik/releases/download/v1.0/quran.word.by.word.tajik.zip) |
+| **Download (zip: JSON + SQLite)** | [quran.word.by.word.tajik.zip](https://github.com/SakinaDevGroup/quran-word-by-word-tajik/releases/download/v1.1/quran.word.by.word.tajik.zip) |
 | **Used in** | [SAKINA Quran Desktop](https://github.com/SakinaDevGroup/SakinaQuranDesktop) (Windows, macOS) |
 
 ## Example — Al-Fatiha 1:1 and 1:7
@@ -19,8 +19,8 @@
 |---|---|---|
 | بِسْمِ | ба номи | bis'mi |
 | ٱللَّهِ | Худованд | l-lahi |
-| ٱلرَّحْمَـٰنِ | бахшанда | l-raḥmāni |
-| ٱلرَّحِيمِ | меҳрубон | l-raḥīmi |
+| ٱلرَّحْمَـٰنِ | Бахшанда | l-raḥmāni |
+| ٱلرَّحِيمِ | Меҳрубон | l-raḥīmi |
 
 | صِرَٰطَ | ٱلَّذِينَ | أَنْعَمْتَ | عَلَيْهِمْ | غَيْرِ | ٱلْمَغْضُوبِ | عَلَيْهِمْ | وَلَا | ٱلضَّآلِّينَ |
 |---|---|---|---|---|---|---|---|---|
@@ -36,6 +36,7 @@
 | [corrections/izofa.tsv](corrections/izofa.tsv) | 2,069 words that received the Tajik izofa «‑и» (before → after) |
 | [corrections/from-arabic.tsv](corrections/from-arabic.tsv) | 216 meanings written from the Arabic original |
 | [corrections/place-fixes.tsv](corrections/place-fixes.tsv) | 685 reviewed corrections at single places |
+| [corrections/capital-letters.tsv](corrections/capital-letters.tsv) | 1,024 names of Allah and 51 other proper names written with a capital letter (before → after) |
 | Release asset `quran.word.by.word.tajik.zip` | `quran_wbw_tg.json` + `quran_wbw_tg.db` (the form the app downloads) |
 
 ## Format
@@ -73,8 +74,16 @@ SQLite: `words(id, location UNIQUE, surah, ayah, position, char_type, arabic, tr
 2. **Persian → Tajik Cyrillic.** Every Persian meaning was written in Tajik Cyrillic letters word by word with a Persian–Tajik word list made for this set. Persian script does not write short vowels, so words that look the same (for example مثل — «мисли» / «масал») were checked in context, place by place.
 3. **Izofa.** Persian script does not write the izofa, but Tajik does: «ба ном» → «ба номи», «рӯз» → «рӯзи», «роҳ касоне, ки» → «роҳи касоне, ки». The izofa was added where the Arabic word is the first term of a construct (iḍāfa): a noun without al‑, tanween or a pronoun, followed by its second term. The grammar of each word was taken from the [Quranic Arabic Corpus](https://corpus.quran.com) morphology (used only as a reference; none of its data is copied here). List: [corrections/izofa.tsv](corrections/izofa.tsv).
 4. **Checked against the Arabic original.** Where the Persian source has no meaning (`0`, `<null>`) or has the meanings moved by one word, the meaning was written from the Arabic — 216 words ([corrections/from-arabic.tsv](corrections/from-arabic.tsv)). Other mistakes of the source were corrected at their places, for example «қавми ман» (“my people”) for قَوْمِ مُوسَىٰٓ (“the people of Musa”) → «қавми» ([corrections/place-fixes.tsv](corrections/place-fixes.tsv)).
+5. **Capital letters for names.** The names and attributes of Allah are written with a capital letter — «Бахшанда», «Меҳрубон», «Шикастнопазир», «Ҳаким», «Доно» — in all 1,024 places where the Arabic word refers to Allah. Each place was checked in its Arabic context: the same Arabic words used for people or things stay lowercase (ٱلْعَزِيزِ for the governor of Egypt, سَـٰحِرٍ عَلِيمٍ “a learned sorcerer”, عَذَابٌ عَظِيمٌ “a great punishment”). Other proper names that were only described are now written out — «Лот», «Уззо», «эй Молик», «Масҷид-ул-ҳаром», «Рӯҳ-ул-қудс», «Қадр» (97:1). List: [corrections/capital-letters.tsv](corrections/capital-letters.tsv).
 
 The meanings follow the Persian word-by-word translation and stay close to the Arabic words; they are an aid to understanding, not a full translation of the Qur’an.
+
+## Versions
+
+| Version | Changes |
+|---|---|
+| v1.1 | Names of Allah and proper names with capital letters ([corrections/capital-letters.tsv](corrections/capital-letters.tsv)) |
+| v1.0 | First release |
 
 ## Use
 
